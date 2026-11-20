@@ -3638,31 +3638,6 @@ namespace Refresher1C.Service
                                orderItems,
                                cancellationToken),
                         });
-                        //await _docService.NewOrder(
-                        //   "WILDBERRIES",
-                        //   firmaId,
-                        //   customerId,
-                        //   dogovorId,
-                        //   authorization,
-                        //   encoding,
-                        //   Common.SkladEkran,
-                        //   "",
-                        //   deliveryServiceId,
-                        //   deliveryServiceName,
-                        //   StinDeliveryPartnerType.WILDBERRIES,
-                        //   StinDeliveryType.DELIVERY,
-                        //   0,
-                        //   0,
-                        //   StinPaymentType.NotFound,
-                        //   StinPaymentMethod.NotFound,
-                        //   "0",
-                        //   "",
-                        //   address,
-                        //   wbOrder.Id.ToString(),
-                        //   wbOrder.Id.ToString(),
-                        //   shipmentDate,
-                        //   orderItems,
-                        //   stoppingToken);
                     }
                 }
             }
@@ -3834,7 +3809,7 @@ namespace Refresher1C.Service
                         }
                         if (needCreateDoc)
                         {
-                            if (!TimeSpan.TryParse("16:00", out TimeSpan limitTime))
+                            if (!TimeSpan.TryParse("14:00", out TimeSpan limitTime))
                                 limitTime = TimeSpan.MinValue;
                             var leavingDate = DateTime.Now.TimeOfDay > limitTime ? 1 : 0;
                             var firstProductCode = posting.Products.Select(x => x.Offer_id.Decode(encoding)).FirstOrDefault();
