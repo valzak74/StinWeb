@@ -21,10 +21,10 @@ namespace StinWeb.Controllers.Обработки
 {
     public class HistoryReportController : Controller
     {
-        private StinDbContext _context;
+        private ReplicaDbContext _context;
         private readonly ILogger<MarketplaceMatrixController> _logger;
 
-        public HistoryReportController(StinDbContext context, ILogger<MarketplaceMatrixController> logger)
+        public HistoryReportController(ReplicaDbContext context, ILogger<MarketplaceMatrixController> logger)
         {
             _context = context;
             _logger = logger;
@@ -313,6 +313,7 @@ namespace StinWeb.Controllers.Обработки
                                 : отменаНабора.j != null ? Common.DateTimeIddoc(отменаНабора.j.DateTimeIddoc).ToString("dd-MM-yy")
                                 : "",
                         };
+
             var nativeData = await query.ToListAsync(cancellationToken);
 
             foreach (var item in nativeData)

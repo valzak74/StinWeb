@@ -5,13 +5,13 @@ using Microsoft.EntityFrameworkCore.Metadata;
 
 namespace StinClasses.Models
 {
-    public partial class StinDbContext : DbContext
+    public partial class BaseDbContext : DbContext
     {
-        public StinDbContext()
+        public BaseDbContext()
         {
         }
 
-        public StinDbContext(DbContextOptions<StinDbContext> options)
+        protected BaseDbContext(DbContextOptions options)
             : base(options)
         {
         }
