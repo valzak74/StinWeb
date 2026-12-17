@@ -150,10 +150,10 @@ namespace StinClasses.MarketCommission
                 case ModelTypeOzon.RealFBS:
                     return volumeWeight switch
                     {
-                        <= 1m => 900,
-                        <= 6m => 1000,
-                        <= 14m => 1200,
-                        <= 30m => 1700,
+                        <= 1m => 300,
+                        <= 6m => 400,
+                        <= 14m => 600,
+                        <= 30m => 1100,
                         <= 65m => 2800,
                         <= 120m => 4300,
                         <= 200m => 5600,
